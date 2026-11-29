@@ -1,0 +1,7 @@
+[
+  {"id": "E001", "name": "Anna Keller", "email": "anna.keller@neckar-robotics.example", "role": "employee", "department": "Perception", "manager_id": "E004", "start_date": "2023-04-01", "leave_total": 30, "leave_taken": 12},
+  {"id": "E002", "name": "Jonas Weber", "email": "jonas.weber@neckar-robotics.example", "role": "employee", "department": "Platform", "manager_id": "E004", "start_date": "2024-09-15", "leave_total": 30, "leave_taken": 25},
+  {"id": "E003", "name": "Lea Fischer", "email": "lea.fischer@neckar-robotics.example", "role": "hr", "department": "People", "manager_id": null, "start_date": "2021-01-10", "leave_total": 30, "leave_taken": 8},
+  {"id": "E004", "name": "Markus Braun", "email": "markus.braun@neckar-robotics.example", "role": "employee", "department": "Engineering", "manager_id": null, "start_date": "2019-06-01", "leave_total": 30, "leave_taken": 17},
+  {"id": "E005", "name": "Sofia Romano", "email": "sofia.romano@neckar-robotics.example", "role": "employee", "department": "Perception", "manager_id": "E004", "start_date": "2026-12-01", "leave_total": 30, "leave_taken": 0}
+]

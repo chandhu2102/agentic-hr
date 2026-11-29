@@ -1,0 +1,17 @@
+Name: Thomas Schulz
+Email: t.schulz@mail.example
+Phone: 0711 555 1234
+Age: 41
+
+SUMMARY
+Backend engineer with 9 years of experience building APIs and data platforms.
+
+EXPERIENCE
+2018 - present  Senior Backend Engineer, LogiCloud
+- Python FastAPI services on AWS, PostgreSQL, Redis
+- Terraform and Kubernetes for infrastructure
+2015 - 2018  Developer, Webagentur
+- Django, PostgreSQL
+
+SKILLS
+Python, FastAPI, PostgreSQL, Docker, Kubernetes, Redis, AWS, Terraform

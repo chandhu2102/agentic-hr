@@ -1,0 +1,32 @@
+[
+  {
+    "id": "J-101",
+    "title": "Machine Learning Engineer",
+    "team": "Perception",
+    "location": "Tübingen (hybrid)",
+    "min_years": 2,
+    "required_skills": ["python", "pytorch", "computer vision", "docker"],
+    "nice_to_have": ["kubernetes", "onnx", "c++", "slurm", "mlops"],
+    "status": "open"
+  },
+  {
+    "id": "J-102",
+    "title": "Backend Engineer",
+    "team": "Platform",
+    "location": "Stuttgart (hybrid)",
+    "min_years": 3,
+    "required_skills": ["python", "fastapi", "postgresql", "docker"],
+    "nice_to_have": ["kubernetes", "redis", "aws", "terraform"],
+    "status": "open"
+  },
+  {
+    "id": "J-103",
+    "title": "HR Operations Werkstudent (m/w/d)",
+    "team": "People",
+    "location": "Tübingen",
+    "min_years": 0,
+    "required_skills": ["excel", "communication", "german"],
+    "nice_to_have": ["sap successfactors", "personio", "python"],
+    "status": "open"
+  }
+]

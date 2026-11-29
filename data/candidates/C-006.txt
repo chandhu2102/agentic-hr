@@ -1,0 +1,16 @@
+Name: Ana Costa
+Email: ana.costa@mail.example
+Phone: +351 912 345 678
+Nationality: Portuguese
+
+SUMMARY
+Platform engineer with 3 years of experience in cloud infrastructure.
+
+EXPERIENCE
+2023 - present  DevOps Engineer, CloudNine
+- Docker, Kubernetes, Terraform on AWS
+- Some Python scripting and FastAPI internal tools
+2022 - 2023  IT Support
+
+SKILLS
+Docker, Kubernetes, Terraform, AWS, Python, FastAPI, Bash

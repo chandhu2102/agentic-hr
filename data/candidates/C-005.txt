@@ -1,0 +1,15 @@
+Name: Lukas Becker
+Email: lukas.becker@student.example
+Phone: +49 157 0000 1111
+Date of birth: 05.05.2003
+
+SUMMARY
+Bachelor student in Business Administration looking for a Werkstudent role in HR.
+
+EXPERIENCE
+2024 - present  Student assistant, University career service
+- Organised events, strong communication with students and companies
+- Maintained applicant lists in Excel
+
+SKILLS
+Excel, Communication, German (native), English (C1), Personio

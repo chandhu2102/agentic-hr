@@ -1,0 +1,19 @@
+Name: Priya Natarajan
+Email: priya.n@mail.example
+Phone: +49 160 9876 5432
+Date of birth: 02.08.1999
+Gender: female
+Nationality: Indian
+
+SUMMARY
+MSc Machine Learning student with 2 years of industry experience in deep learning.
+
+EXPERIENCE
+2023 - present  Werkstudentin ML, AutoSense AG
+- Built PyTorch pipelines for monocular depth and object detection
+- Ran large training jobs on a Slurm GPU cluster
+2021 - 2022  Software Engineer Intern, Bengaluru
+- Python data pipelines, Docker
+
+SKILLS
+Python, PyTorch, Computer Vision, Docker, Slurm, MLOps, Weights & Biases

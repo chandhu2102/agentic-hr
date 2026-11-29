@@ -1,0 +1,15 @@
+Name: Elif Yilmaz
+Email: elif.yilmaz@mail.example
+Phone: +49 176 1122 3344
+Date of birth: 1998-11-20
+
+SUMMARY
+Data scientist with 1 year of experience, interested in computer vision.
+
+EXPERIENCE
+2025 - present  Junior Data Scientist, RetailInsights
+- Python, scikit-learn, SQL dashboards
+- Small PyTorch image classification prototype
+
+SKILLS
+Python, PyTorch, SQL, Pandas, Tableau

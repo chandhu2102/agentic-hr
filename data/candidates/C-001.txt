@@ -1,0 +1,20 @@
+Name: Maximilian Hoffmann
+Email: max.hoffmann@mail.example
+Phone: +49 151 2345 6789
+Date of birth: 14.03.1996
+Nationality: German
+Marital status: married
+Photo: attached
+
+SUMMARY
+Machine learning engineer with 4 years of experience in computer vision for robotics.
+
+EXPERIENCE
+2022 - present  ML Engineer, Visionworks GmbH
+- Trained PyTorch detection and segmentation models for industrial inspection
+- Exported models to ONNX and deployed with Docker and Kubernetes
+2020 - 2022  Research Assistant, University lab
+- Stereo depth estimation, Python, C++
+
+SKILLS
+Python, PyTorch, Computer Vision, Docker, Kubernetes, ONNX, C++, Git

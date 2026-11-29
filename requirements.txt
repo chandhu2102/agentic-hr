@@ -1,0 +1,11 @@
+langgraph>=0.4
+langchain>=0.3
+langchain-core>=0.3
+langchain-anthropic>=0.3   # or langchain-openai / langchain-ollama
+pydantic>=2.7
+fastapi>=0.115
+uvicorn[standard]>=0.30
+streamlit>=1.38
+pandas>=2.2
+python-dotenv>=1.0
+pytest>=8.0
